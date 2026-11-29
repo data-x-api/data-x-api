@@ -1,0 +1,31 @@
+# DataXAPI：给 AI 和开发者用的社媒数据 API
+
+想用程序或 AI 读小红书、抖音、公众号、视频号的公开数据？[DataXAPI](https://dataxapi.com/zh/?ref=gh-profile) 一把 Key 就能调 21 个平台的 250 多个接口。不用登录平台账号，不用 Cookie；按次付费，$0.0003 起，失败不扣费。[免费试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-profile)。
+
+## 现成的小工具，一个解决一件事
+
+| 要办的事 | 仓库 |
+|---|---|
+| 公众号历史文章批量导出成 Markdown 和 CSV，不用扫码 | [wechat-article-export](https://github.com/data-x-api/wechat-article-export) |
+| 把微信公众号变成 RSS 订阅 | [wechat-rss](https://github.com/data-x-api/wechat-rss) |
+| 让 Claude Code、Cursor 读小红书，不用登录和 Cookie | [xiaohongshu-mcp-no-login](https://github.com/data-x-api/xiaohongshu-mcp-no-login) |
+| 查抖音指数（巨量算数）关键词热度，导出 CSV | [douyin-index-api](https://github.com/data-x-api/douyin-index-api) |
+| 查小红书蒲公英达人的报价和粉丝画像 | [pugongying-api](https://github.com/data-x-api/pugongying-api) |
+| 找爆款选题、导评论、视频转文字、盯同行（技能合集） | [zimeiti-skills](https://github.com/data-x-api/zimeiti-skills) |
+
+## 接进 AI 和工作流
+
+- **MCP**（Claude、ChatGPT、Cursor 等）：`https://api.dataxapi.com/mcp`，说明在 [dataxapi-mcp](https://github.com/data-x-api/dataxapi-mcp)
+- **Agent 技能**：`npx skills add data-x-api/skills`，见 [skills](https://github.com/data-x-api/skills)
+- **工作流**：[Dify 插件](https://github.com/data-x-api/dify-plugin-dataxapi)、[n8n 节点](https://github.com/data-x-api/n8n-nodes-dataxapi)、[LangChain 工具](https://github.com/data-x-api/langchain-dataxapi)
+- **SDK 和命令行**：`pip install dataxapi`、`npm install @dataxapi/sdk`、`npx dataxapi`，源码和文档在 [dataxapi](https://github.com/data-x-api/dataxapi)
+
+## 按平台找接口
+
+[抖音](https://github.com/data-x-api/douyin-api) · [小红书](https://github.com/data-x-api/xiaohongshu-api) · [微信公众号](https://github.com/data-x-api/wechat-api) · [视频号](https://github.com/data-x-api/wechat-channels-api) · [微博](https://github.com/data-x-api/weibo-api) · [B站](https://github.com/data-x-api/bilibili-api) · [知乎](https://github.com/data-x-api/zhihu-api) · [快手](https://github.com/data-x-api/kuaishou-api) · [TikTok](https://github.com/data-x-api/tiktok-api) · [X](https://github.com/data-x-api/x-twitter-api) · [YouTube](https://github.com/data-x-api/youtube-api) · [Reddit](https://github.com/data-x-api/reddit-api) · [Instagram](https://github.com/data-x-api/instagram-api) · [广告库](https://github.com/data-x-api/ad-library-api)
+
+## English
+
+DataXAPI is a social and market data API for AI agents and developers: Douyin, Xiaohongshu (RedNote), WeChat, TikTok, X, YouTube and more, over 250 endpoints across 21 platforms behind one key. No platform login or cookies. Paid per call from $0.0003; failed calls are free. [Free trial, up to 333 calls, no card](https://dataxapi.com/signin/?button=gh-profile) · [All endpoints](https://dataxapi.com/apis/?ref=gh-profile) · [MCP](https://dataxapi.com/mcp/?ref=gh-profile)
+
+Questions: support@dataxapi.com
