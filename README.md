@@ -16,7 +16,7 @@
 ## 接进 AI 和工作流
 
 - **MCP**（Claude、ChatGPT、Cursor 等）：`https://api.dataxapi.com/mcp`，说明在 [dataxapi-mcp](https://github.com/data-x-api/dataxapi-mcp)
-- **Codex、DeepSeek Harness 插件**：[codex-dataxapi](https://github.com/data-x-api/codex-dataxapi)（`codex plugin marketplace add data-x-api/codex-dataxapi`）、[dsh-dataxapi](https://github.com/data-x-api/dsh-dataxapi)，装上就有 MCP 和办事技能
+- **Claude、Codex、DeepSeek Harness 插件**：[claude-dataxapi](https://github.com/data-x-api/claude-dataxapi)（`/plugin install dataxapi --marketplace data-x-api/claude-dataxapi`）、[codex-dataxapi](https://github.com/data-x-api/codex-dataxapi)（`codex plugin marketplace add data-x-api/codex-dataxapi`）、[dsh-dataxapi](https://github.com/data-x-api/dsh-dataxapi)，装上就有 MCP 和办事技能
 - **Agent 技能**：`npx skills add data-x-api/skills`，见 [skills](https://github.com/data-x-api/skills)
 - **工作流**：[Dify 插件](https://github.com/data-x-api/dify-plugin-dataxapi)、[n8n 节点](https://github.com/data-x-api/n8n-nodes-dataxapi)、[LangChain 工具](https://github.com/data-x-api/langchain-dataxapi)
 - **SDK 和命令行**：`pip install dataxapi`、`npm install @dataxapi/sdk`、`npx dataxapi`，源码和文档在 [dataxapi](https://github.com/data-x-api/dataxapi)
