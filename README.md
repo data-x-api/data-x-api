@@ -9,6 +9,7 @@
 | 公众号历史文章批量导出成 Markdown 和 CSV，不用扫码 | [wechat-article-export](https://github.com/data-x-api/wechat-article-export) |
 | 把微信公众号变成 RSS 订阅 | [wechat-rss](https://github.com/data-x-api/wechat-rss) |
 | 让 Claude Code、Cursor 读小红书，不用登录和 Cookie | [xiaohongshu-mcp-no-login](https://github.com/data-x-api/xiaohongshu-mcp-no-login) |
+| 小红书按关键词搜笔记，再取同一篇的详情和评论，导出 CSV（英文） | [xiaohongshu-search-comments](https://github.com/data-x-api/xiaohongshu-search-comments) |
 | 查抖音指数（巨量算数）关键词热度，导出 CSV | [douyin-index-api](https://github.com/data-x-api/douyin-index-api) |
 | 查小红书蒲公英达人的报价和粉丝画像 | [pugongying-api](https://github.com/data-x-api/pugongying-api) |
 | 找爆款选题、导评论、视频转文字、盯同行（技能合集） | [zimeiti-skills](https://github.com/data-x-api/zimeiti-skills) |
