@@ -11,6 +11,9 @@
 | 让 Claude Code、Cursor 读小红书，不用登录和 Cookie | [xiaohongshu-mcp-no-login](https://github.com/data-x-api/xiaohongshu-mcp-no-login) |
 | 小红书按关键词搜笔记，再取同一篇的详情和评论，导出 CSV（英文） | [xiaohongshu-search-comments](https://github.com/data-x-api/xiaohongshu-search-comments) |
 | 查抖音指数（巨量算数）关键词热度，导出 CSV | [douyin-index-api](https://github.com/data-x-api/douyin-index-api) |
+| B 站视频评论和楼中楼回复导出成 CSV，不用登录 | [bilibili-comments-export](https://github.com/data-x-api/bilibili-comments-export) |
+| 抖音博主主页的作品导出成 CSV，含点赞、评论、转发、收藏 | [douyin-user-videos-export](https://github.com/data-x-api/douyin-user-videos-export) |
+| 抖音多条视频的评论和楼中楼回复批量导出成 CSV | [douyin-comments-export](https://github.com/data-x-api/douyin-comments-export) |
 | 查小红书蒲公英达人的报价和粉丝画像 | [pugongying-api](https://github.com/data-x-api/pugongying-api) |
 | 找爆款选题、导评论、视频转文字、盯同行（技能合集） | [zimeiti-skills](https://github.com/data-x-api/zimeiti-skills) |
 
