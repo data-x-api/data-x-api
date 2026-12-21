@@ -6,7 +6,7 @@
 
 | 要办的事 | 仓库 |
 |---|---|
-| 公众号历史文章批量导出成 Markdown 和 CSV，不用扫码 | [wechat-article-export](https://github.com/data-x-api/wechat-article-export) |
+| 按词和按号核对公众号文章，批量导出 Markdown 和 CSV | [wechat-article-export](https://github.com/data-x-api/wechat-article-export) |
 | 把微信公众号变成 RSS 订阅 | [wechat-rss](https://github.com/data-x-api/wechat-rss) |
 | 让 Claude Code、Cursor 读小红书，不用登录和 Cookie | [xiaohongshu-mcp-no-login](https://github.com/data-x-api/xiaohongshu-mcp-no-login) |
 | 小红书按关键词搜笔记，再取同一篇的详情和评论，导出 CSV（英文） | [xiaohongshu-search-comments](https://github.com/data-x-api/xiaohongshu-search-comments) |
@@ -14,6 +14,8 @@
 | B 站视频评论和楼中楼回复导出成 CSV，不用登录 | [bilibili-comments-export](https://github.com/data-x-api/bilibili-comments-export) |
 | 抖音博主主页的作品导出成 CSV，含点赞、评论、转发、收藏 | [douyin-user-videos-export](https://github.com/data-x-api/douyin-user-videos-export) |
 | 抖音多条视频的评论和楼中楼回复批量导出成 CSV | [douyin-comments-export](https://github.com/data-x-api/douyin-comments-export) |
+| 按视频号作品导出评论和回复，支持断点续取 | [wechat-channels-video-comments](https://github.com/data-x-api/wechat-channels-video-comments) |
+| 导出 Reddit 原帖和讨论，保留回复层级和原文链接 | [reddit-thread-export](https://github.com/data-x-api/reddit-thread-export) |
 | 查小红书蒲公英达人的报价和粉丝画像 | [pugongying-api](https://github.com/data-x-api/pugongying-api) |
 | 找爆款选题、导评论、视频转文字、盯同行（技能合集） | [zimeiti-skills](https://github.com/data-x-api/zimeiti-skills) |
 
