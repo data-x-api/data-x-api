@@ -1,6 +1,16 @@
-# DataXAPI：给 AI 和开发者用的社媒数据 API
+# DataXAPI：给 AI 和开发者用的社媒、电商、AI 回答和搜索 API
 
-想用程序或 AI 读小红书、抖音、公众号、视频号的公开数据？[DataXAPI](https://dataxapi.com/zh/?ref=gh-profile) 一把 Key 就能调 21 个平台的 250 多个接口。不用登录平台账号，不用 Cookie；按次付费，$0.0003 起，失败不扣费。[免费试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-profile)。
+想用程序或 AI 读小红书、抖音、公众号、视频号的公开数据？[DataXAPI](https://dataxapi.com/zh/?ref=gh-profile) 一把 Key 就能查，不用登录平台账号，也不用 Cookie。按次付费，每次 $0.0003 起，失败不扣费。[免费试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-profile)。
+
+## 查商品价格、AI 回答和搜索结果
+
+| 想查什么 | 从这里开始 |
+|---|---|
+| 淘宝、京东、1688、闲鱼、亚马逊、eBay 等平台的商品、价格和评价 | [电商数据 API 和比价脚本](https://github.com/data-x-api/ecommerce-data-api) 按平台和币种列出最低价和中位价，导出 CSV |
+| 豆包、DeepSeek、元宝、千问、ChatGPT 等 AI 的回答里有没有提到你的品牌，引用了哪些网页 | [AI 回答和引用采集脚本](https://github.com/data-x-api/ai-answers-api) 导出回答全文，区分明确引用和仅列出的来源 |
+| Google、必应搜索结果，网页转 Markdown，SEO 排名、外链和网站流量 | [搜索与 SEO 接口](https://dataxapi.com/zh/categories/search-seo/?ref=gh-profile) |
+
+还可以查[应用和商家评价](https://dataxapi.com/zh/categories/apps-reviews/?ref=gh-profile)、[招聘职位和房源](https://dataxapi.com/zh/categories/jobs-real-estate/?ref=gh-profile)，或用 AI [生成图片和视频](https://dataxapi.com/zh/categories/ai-generation/?ref=gh-profile)。
 
 ## 现成的小工具，一个解决一件事
 
@@ -33,6 +43,6 @@
 
 ## English
 
-DataXAPI is a social and market data API for AI agents and developers: Douyin, Xiaohongshu (RedNote), WeChat, TikTok, X, YouTube and more, over 250 endpoints across 21 platforms behind one key. No platform login or cookies. Paid per call from $0.0003; failed calls are free. [Free trial, up to 333 calls, no card](https://dataxapi.com/signin/?button=gh-profile) · [All endpoints](https://dataxapi.com/apis/?ref=gh-profile) · [MCP](https://dataxapi.com/mcp/?ref=gh-profile)
+DataXAPI is a social and market data API for AI agents and developers: Douyin, Xiaohongshu (RedNote), WeChat, TikTok, X, YouTube and more. Use the same key to compare product prices, track brand mentions and citations in AI answers, search the web or convert pages to Markdown. No platform login or cookies. Paid per call from $0.0003. Failed calls are free. [Free trial, up to 333 calls, no card](https://dataxapi.com/signin/?button=gh-profile) · [All endpoints](https://dataxapi.com/apis/?ref=gh-profile) · [MCP](https://dataxapi.com/mcp/?ref=gh-profile)
 
 Questions: support@dataxapi.com
