@@ -16,6 +16,7 @@
 
 | 要办的事 | 仓库 |
 |---|---|
+| 每天盯小红书、抖音、公众号的同行，新发和涨幅推到飞书、企业微信、钉钉 | [social-media-monitor](https://github.com/data-x-api/social-media-monitor) |
 | 按词和按号核对公众号文章，批量导出 Markdown 和 CSV | [wechat-article-export](https://github.com/data-x-api/wechat-article-export) |
 | 把微信公众号变成 RSS 订阅 | [wechat-rss](https://github.com/data-x-api/wechat-rss) |
 | 让 Claude Code、Cursor 读小红书，不用登录和 Cookie | [xiaohongshu-mcp-no-login](https://github.com/data-x-api/xiaohongshu-mcp-no-login) |
