@@ -22,6 +22,10 @@
 | 按词和按号核对公众号文章，批量导出 Markdown 和 CSV | [wechat-article-export](https://github.com/data-x-api/wechat-article-export) |
 | 把微信公众号变成 RSS 订阅 | [wechat-rss](https://github.com/data-x-api/wechat-rss) |
 | 让 Claude Code、Cursor 读小红书，不用登录和 Cookie | [xiaohongshu-mcp-no-login](https://github.com/data-x-api/xiaohongshu-mcp-no-login) |
+| 让 Claude Code、Cursor 读公众号文章、阅读数和评论，不用扫码 | [wechat-mcp-no-login](https://github.com/data-x-api/wechat-mcp-no-login) |
+| 按关键词把小红书、抖音、B 站、微博等 15 个平台的内容和评论导成 CSV，MediaCrawler 停更后的替代 | [social-media-export](https://github.com/data-x-api/social-media-export) |
+| 查某一天的微博热搜，抖音、知乎、B 站、快手的也有，免费下载 | [hot-search-archive](https://github.com/data-x-api/hot-search-archive) |
+| youtube-transcript-api 在服务器上报 RequestBlocked、IpBlocked，改一行就好 / Fixes RequestBlocked and IpBlocked | [youtube-transcript-fallback](https://github.com/data-x-api/youtube-transcript-fallback) |
 | 小红书按关键词搜笔记，再取同一篇的详情和评论，导出 CSV（英文） | [xiaohongshu-search-comments](https://github.com/data-x-api/xiaohongshu-search-comments) |
 | 查抖音指数（巨量算数）关键词热度，导出 CSV | [douyin-index-api](https://github.com/data-x-api/douyin-index-api) |
 | B 站视频评论和楼中楼回复导出成 CSV，不用登录 | [bilibili-comments-export](https://github.com/data-x-api/bilibili-comments-export) |
