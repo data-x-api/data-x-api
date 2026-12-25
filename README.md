@@ -19,6 +19,8 @@
 | 每天盯小红书、抖音、公众号的同行，新发和涨幅推到飞书、企业微信、钉钉 | [social-media-monitor](https://github.com/data-x-api/social-media-monitor) |
 | 小红书、B 站、抖音、快手、视频号、TikTok、YouTube 视频批量转文字，贴一批链接或给一个博主 / Bulk video transcripts | [bulk-video-transcripts](https://github.com/data-x-api/bulk-video-transcripts) |
 | 浏览器插件：打开网页点一下，导出抖音、小红书等 27 个平台的评论，视频转文字 | [comment-exporter-extension](https://github.com/data-x-api/comment-exporter-extension) |
+| 用浏览器插件批量查小红书、抖音达人报价，导出 Excel | [influencer-rates-extension](https://github.com/data-x-api/influencer-rates-extension) |
+| 在竞品网站打开插件，查 Facebook、Instagram、Google、TikTok 和 LinkedIn 广告，导出 Excel | [competitor-ads-extension](https://github.com/data-x-api/competitor-ads-extension) |
 | 按词和按号核对公众号文章，批量导出 Markdown 和 CSV | [wechat-article-export](https://github.com/data-x-api/wechat-article-export) |
 | 把微信公众号变成 RSS 订阅 | [wechat-rss](https://github.com/data-x-api/wechat-rss) |
 | 让 Claude Code、Cursor 读小红书，不用登录和 Cookie | [xiaohongshu-mcp-no-login](https://github.com/data-x-api/xiaohongshu-mcp-no-login) |
